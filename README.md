@@ -4,7 +4,7 @@
   <strong>Ontario, Canada</strong> &nbsp; · &nbsp; Kavosh AI &amp; Robotics Academy &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/ermia-karimi-923464263/">LinkedIn ↗</a>
 </p>
 
-I’m a high school student building software for autonomous robots and fitness apps. I represented Canada at RoboCupJunior 2026, where our alliance won the [Rescue Simulation SuperTeam competition](https://rescue.rcj.cloud/events/2026/RoboCup2026/award).
+I represented Canada with **Kavosh_Simul** at RoboCupJunior 2026 in Incheon, South Korea. Our alliance with Speshari and learnsteam won the [Rescue Simulation SuperTeam competition](https://rescue.rcj.cloud/events/2026/RoboCup2026/award).
 
 ## Selected work
 
@@ -12,14 +12,14 @@ I’m a high school student building software for autonomous robots and fitness 
   <tr>
     <td width="50%" valign="top">
       <h3>🧭 &nbsp;Rescue robotics</h3>
-      <p>How can a robot find rescue targets in a maze it has never seen?</p>
-      <p>With <strong>Kavosh_Simul</strong>, I work on target recognition and test how our robot performs across simulated rescue courses.</p>
+      <p>How can a robot find targets in an unfamiliar maze?</p>
+      <p>I work on target recognition and help integrate it with navigation and mapping. I test how reliably our robot locates targets in simulation.</p>
       <sub><strong>PYTHON &nbsp; / &nbsp; WEBOTS &nbsp; / &nbsp; EREBUS</strong></sub>
     </td>
     <td width="50%" valign="top">
       <h3>⚡ &nbsp;EffortCoin</h3>
-      <p>How can a phone tell when a push-up is complete?</p>
-      <p>I turned a Python push-up counter into a Flutter app that guides workouts, counts repetitions and gives feedback on form.</p>
+      <p>How can a phone recognize a complete push-up?</p>
+      <p>I built a Python prototype to count push-ups, then developed a Flutter app that tracks workouts and gives feedback on exercise form.</p>
       <sub><strong>FLUTTER &nbsp; / &nbsp; DART &nbsp; / &nbsp; MEDIAPIPE</strong></sub>
     </td>
   </tr>
@@ -31,10 +31,10 @@ Earlier projects include a touchless keyboard, a school attendance prototype and
 
 | Year | Result | Competition |
 | :--- | :--- | :--- |
-| 2026 | **1st · SuperTeam** | RoboCupJunior World Championship · Rescue Simulation |
-| 2026 | **1st · Toronto and Vancouver West** | RoboCupJunior Rescue Simulation |
+| 2026 | **1st place** | RoboCupJunior · Rescue Simulation SuperTeam |
+| 2026 | **1st in Toronto and Vancouver West** | RoboCupJunior · Rescue Simulation |
 | 2026 | **Merit Award** | Canada Youth Innovation Competition |
-| 2025 | **Gold · Mathematics** and **Silver · Science** | International STEM Olympiad |
+| 2025 | **Gold in Mathematics** and **Silver in Science** | International STEM Olympiad |
 | 2024–25 | **1st in 2024 · 2nd in 2025** | FIRA Canada · Innovation and Business U19 |
 | 2024 | **Gold · [6th worldwide in Grade 9 Science](https://ugurokullari.k12.tr/izmir-narlidere-ugur-okullari-kampusu/basarilarimiz/uluslararasi-stem-olimpiyatlari-dunya-altincisi-ugurda)** | International STEM Olympiad |
 
