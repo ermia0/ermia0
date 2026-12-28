@@ -32,11 +32,18 @@ Earlier projects include a touchless keyboard, a school attendance prototype and
 | Year | Result | Competition |
 | :--- | :--- | :--- |
 | 2026 | **1st place** | RoboCupJunior · Rescue Simulation SuperTeam |
-| 2026 | **1st in Toronto and Vancouver West** | RoboCupJunior · Rescue Simulation |
+| 2026 | **1st place** | RoboCupJunior Americas Super Regional · Rescue Simulation Main Competition, Toronto |
+| 2026 | **1st place** | RoboCup Canada Open · Rescue Simulation, Vancouver West |
 | 2026 | **Merit Award** | Canada Youth Innovation Competition |
 | 2025 | **Gold in Mathematics** and **Silver in Science** | International STEM Olympiad |
 | 2024–25 | **1st in 2024 · 2nd in 2025** | FIRA Canada · Innovation and Business U19 |
 | 2024 | **Gold · [6th worldwide in Grade 9 Science](https://ugurokullari.k12.tr/izmir-narlidere-ugur-okullari-kampusu/basarilarimiz/uluslararasi-stem-olimpiyatlari-dunya-altincisi-ugurda)** | International STEM Olympiad |
+
+## Community involvement
+
+- **FIRA RoboWorld Cup & AI Summit 2026** · After two years competing at the FIRA Canada Open, I joined the organizing team as a volunteer with U+ Education Canada. The City of Markham recognized my service.
+- **ENJOY AI Americas Open 2026** · I refereed the Cyber City elementary school division and served on the organizing committee.
+- **FIRST LEGO League Explore** · I assisted a team and volunteered at the Türkiye festivals during the 2023–24 MASTERPIECE season.
 
 ## Languages and tools
 
