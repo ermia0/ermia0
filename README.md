@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09172D,55:123E59,100:08847F&height=218&section=header&text=Ermia%20Karimi&fontColor=FFFFFF&fontSize=61&fontAlignY=37&desc=ROBOTICS%20%20%2F%20%20SOFTWARE%20DEVELOPMENT&descSize=16&descAlignY=56&descColor=86F2D9" alt="Ermia Karimi • Robotics and software development" />
 
 <p align="center">
-  <strong>Ontario, Canada</strong> &nbsp; · &nbsp; Kavosh AI &amp; Robotics Academy &nbsp; · &nbsp; <a href="https://ermia-karimi.kavosh007.chatgpt.site/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/ermia-karimi/">LinkedIn ↗</a>
+  <strong>Ontario, Canada</strong> &nbsp; · &nbsp; Kavosh AI &amp; Robotics Academy &nbsp; · &nbsp; <a href="https://ermiakarimi.pages.dev/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/ermia-karimi/">LinkedIn ↗</a>
 </p>
 
 I represented Canada with **Kavosh_Simul** at RoboCupJunior 2026 in Incheon, South Korea. Our alliance with Speshari and learnsteam won the [Rescue Simulation SuperTeam competition](https://rescue.rcj.cloud/events/2026/RoboCup2026/award).
