@@ -8,21 +8,21 @@ I’m currently working on Rescue Maze. One problem I keep coming back to is how
 
 ## Selected projects
 
-<a href="https://ermiakarimi.pages.dev/#project-rescue"><img width="100%" src="https://ermiakarimi.pages.dev/profile/rescue.jpg?v=2" alt="Rescue simulation at RoboCupJunior 2026"></a>
+<a href="https://ermiakarimi.pages.dev/#project-rescue"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://ermiakarimi.pages.dev/profile/rescue-still.jpg"><img width="100%" src="https://ermiakarimi.pages.dev/profile/rescue.gif" alt="A scan sweeps over the walls of a simulated rescue course."></picture></a>
 
 I worked on wall target recognition and helped my teammates [connect detections to the robot’s map](https://ermiakarimi.pages.dev/#project-rescue). We tested the software in Webots using the Erebus rescue simulator.
 
-<a href="https://ermiakarimi.pages.dev/#project-test"><img width="100%" src="https://ermiakarimi.pages.dev/profile/test.jpg?v=2" alt="Controller testing in Webots"></a>
+<a href="https://ermiakarimi.pages.dev/#project-test"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://ermiakarimi.pages.dev/profile/test-still.jpg"><img width="100%" src="https://ermiakarimi.pages.dev/profile/test.gif" alt="Two illustrated routes for testing controllers on the same Webots course."></picture></a>
 
-A faster run can hide a missed target. My [test plan](https://ermiakarimi.pages.dev/#project-test) compares two controllers on the same course and tracks missed targets and navigation failures alongside run time.
+A faster run can hide a missed target. My [Webots test plan](https://ermiakarimi.pages.dev/#project-test) compares two controllers on the same course and tracks missed targets and navigation failures alongside run time.
 
-<a href="https://ermiakarimi.pages.dev/#project-effort"><img width="100%" src="https://ermiakarimi.pages.dev/profile/effort.jpg?v=2" alt="EffortCoin at the 2025 FIRA Canada Open"></a>
+<a href="https://ermiakarimi.pages.dev/#project-effort"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://ermiakarimi.pages.dev/profile/effort-still.jpg"><img width="100%" src="https://ermiakarimi.pages.dev/profile/effort.gif" alt="The EffortCoin prototype counts push-ups and shows progress."></picture></a>
 
 [EffortCoin](https://ermiakarimi.pages.dev/#project-effort) started as a Python script that counted push-ups with a webcam. I turned it into a Flutter app that also tracks squats and gives feedback on form. It earned a Merit Award at the 2026 Canada Youth Innovation Competition.
 
 All 67 automated checks passed locally, including a test that a brief tracking glitch doesn’t count as a repetition.
 
-<a href="https://ermiakarimi.pages.dev/#project-transit"><img width="100%" src="https://ermiakarimi.pages.dev/profile/transit.jpg?v=2" alt="Passenger counting in İzmir, 2023"></a>
+<a href="https://ermiakarimi.pages.dev/#project-transit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://ermiakarimi.pages.dev/profile/transit-still.jpg"><img width="100%" src="https://ermiakarimi.pages.dev/profile/transit.gif" alt="A camera scan highlights passengers around a bus."></picture></a>
 
 One of my first questions in İzmir was whether a camera could tell me how full a bus was before I got on. I built [two prototypes](https://ermiakarimi.pages.dev/#project-transit) to see how camera angle, crowding and repeated detections affected the count.
 
@@ -30,7 +30,7 @@ I also experimented with a touchless keyboard and adapted a school attendance ap
 
 ## Competition results
 
-<a href="https://ermiakarimi.pages.dev/#awards"><img width="100%" src="https://ermiakarimi.pages.dev/profile/season.jpg?v=2" alt="Team Canada at RoboCupJunior 2026 in Vancouver, Incheon and Toronto"></a>
+<a href="https://ermiakarimi.pages.dev/#awards"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://ermiakarimi.pages.dev/profile/season-still.jpg"><img width="100%" src="https://ermiakarimi.pages.dev/profile/season.gif" alt="Team Canada competitions in Vancouver, Incheon and Toronto."></picture></a>
 
 - **Vancouver West.** We placed first in Rescue Simulation at the RoboCup Canada Open.
 - **Incheon.** Our alliance with Speshari and learnsteam won the SuperTeam event. The [team archive](https://robocup-junior.github.io/rcj-rescue-docs-site/2026/simulation/kavosh-simul/) includes our poster and presentation.
