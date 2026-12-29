@@ -20,13 +20,13 @@
 
 <a href="https://ermiakarimi.pages.dev/#project-effort"><img width="100%" src="https://ermiakarimi.pages.dev/profile/effort.jpg" alt="EffortCoin · Flutter and MediaPipe"></a>
 
-<p><strong>EffortCoin.</strong> I turned a Python push-up counter into a <a href="https://ermiakarimi.pages.dev/#project-effort">workout app</a> that tracks repetitions and gives feedback on form. It earned a Merit Award at the 2026 Canada Youth Innovation Competition.</p>
+<p><strong>EffortCoin.</strong> I turned a Python push-up counter into a <a href="https://ermiakarimi.pages.dev/#project-effort">workout app</a> that tracks repetitions and gives feedback on form. The app earned a Merit Award at the 2026 Canada Youth Innovation Competition. In local testing, 67 automated checks passed across motion tracking, the interface and simulated synchronization.</p>
 
 <a href="https://ermiakarimi.pages.dev/#project-transit"><img width="100%" src="https://ermiakarimi.pages.dev/profile/transit.jpg" alt="Passenger counting · Python and OpenCV"></a>
 
 <p><strong>Passenger counting.</strong> I built <a href="https://ermiakarimi.pages.dev/#project-transit">two prototypes</a> to explore how camera angle, crowding and repeated detections affect estimates of bus occupancy.</p>
 
-<p>Earlier experiments include a touchless keyboard and a school attendance prototype. My current robotics work includes Rescue Maze.</p>
+<p>Earlier experiments include a touchless keyboard and a school attendance prototype. I’m currently working on Rescue Maze.</p>
 
 <h2>Competition results</h2>
 
@@ -35,7 +35,7 @@
 <ul>
 <li><strong>Vancouver West</strong> · First place in Rescue Simulation at the RoboCup Canada Open.</li>
 <li><strong>Incheon</strong> · Our alliance with Speshari and learnsteam won the <a href="https://rescue.rcj.cloud/events/2026/RoboCup2026/award">SuperTeam event</a>. The <a href="https://robocup-junior.github.io/rcj-rescue-docs-site/2026/simulation/kavosh-simul/">team archive</a> includes our poster and presentation.</li>
-<li><strong>Toronto</strong> · First place at the Americas Super Regional in Rescue Simulation. Our team earned the top normalized score in six of seven rounds.</li>
+<li><strong>Toronto</strong> · First place at the Americas Super Regional in Rescue Simulation. Our team earned the top normalized score in <a href="https://ermiakarimi.pages.dev/#toronto">six of seven rounds</a>.</li>
 </ul>
 
 <p><strong>FIRA Canada Open</strong> · My school team, Win-nar, placed first in 2024 and second in 2025 in U19 Innovation and Business.</p>
