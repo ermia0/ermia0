@@ -38,6 +38,8 @@ I also experimented with a touchless keyboard and adapted a school attendance ap
 
 At the **FIRA Canada Open**, my school team, Win-nar, placed first in 2024 and second in 2025 in U19 Innovation and Business.
 
+FIRA Vice President Prof. Soroush Sadeghnejad cited my robotics work in a letter supporting my university applications.
+
 In the **International STEM Olympiad**, I earned gold and placed [sixth worldwide in Grade 9 Science](https://ugurokullari.k12.tr/izmir-narlidere-ugur-okullari-kampusu/basarilarimiz/uluslararasi-stem-olimpiyatlari-dunya-altincisi-ugurda) in 2024. In 2025 I earned gold in Mathematics and silver in Science.
 
 ## Tools I use
