@@ -46,6 +46,13 @@ In the **International STEM Olympiad**, I earned gold and placed [sixth worldwid
 
 I work with Python, C++, Webots, Erebus and OpenCV for robotics. For other software projects I’ve used Dart, Flutter, MediaPipe and Flask. I use Git for version control.
 
+<details>
+<summary>Python coursework</summary>
+
+I completed [Simple coding](https://www.open.edu/openlearn/digital-computing/simple-coding/content-section-0), a two-hour Python course on OpenLearn covering conditionals, loops and functions. The Open University issued my Statement of Participation on 31 December 2026.
+
+</details>
+
 ## Volunteering
 
 After competing at FIRA Canada, I joined the organizing team for the 2026 FIRA RoboWorld Cup & AI Summit as a U+ Education Canada volunteer. The City of Markham recognized my service.
